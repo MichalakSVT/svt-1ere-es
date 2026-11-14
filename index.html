@@ -476,6 +476,7 @@ var GLOSSAIRE = {
  "modèle": "Représentation simplifiée, construite à partir de résultats d'expériences.",
  "milieu de culture": "Mélange nutritif où l'on fait pousser des micro-organismes.",
  "cristal": "Solide aux constituants empilés régulièrement, comme le sel.",
+ "verre": "Solide amorphe : ses atomes ne sont pas organisés régulièrement.",
  "atome": "Particule de base de la matière (environ 0,1 nm).",
  "pyrite": "Minéral de fer et de soufre, opaque, qui forme des cubes.",
  "gypse": "Minéral très commun et très tendre, dont on fait le plâtre.",
@@ -765,8 +766,7 @@ var NIVEAUX = [
     sections: [
      {titre: "Des particules bien plus petites que les cellules", blocs: [
       "Les virus sont des particules beaucoup plus petites que les cellules. Ils sont même bien plus petits que les [[bactéries|bactérie]] : c'est pour cela qu'on ne les voit qu'au [[microscope électronique]].",
-      {table: {legende: "Situer un virus parmi les ordres de grandeur", entetes: ["Objet", "Taille", "Observé avec"],
-       lignes: [["Membrane plasmique (épaisseur)", "7 à 10 nm", "Microscope électronique"], ["Virus de la mosaïque du tabac", "300 nm de long", "Microscope électronique"], ["Bactérie", "1 à 5 µm", "Microscope optique"], ["Cellule végétale ou animale", "10 à 100 µm", "Microscope optique"]]}},
+      "Le virus de la mosaïque du tabac mesure environ 300 nm de long : c'est environ 10 fois moins qu'une bactérie (1 à 5 µm) et des centaines de fois moins qu'une cellule végétale ou animale (10 à 100 µm).",
       "Ils sont constitués d'un ==[[matériel génétique]]== entouré de [[protéines|protéine]]. Le matériel génétique porte les informations nécessaires à la fabrication de nouveaux virus ; les protéines forment une enveloppe qui le protège. Dans le virus de la mosaïque du tabac, ce matériel génétique est un [[ARN]].",
       {aside: "Pour bien comprendre", texte: "Un virus n'a ni [[membrane plasmique]], ni [[cytoplasme]] : ce n'est donc pas une cellule. On parle de « particule » virale. Comparé à une cellule, il est extrêmement simple : quelques molécules assemblées."}
      ]},
@@ -867,8 +867,6 @@ var NIVEAUX = [
      {titre: "Une forme géométrique régulière, quelle que soit la taille", blocs: [
       "Un cristal présente souvent une ==forme géométrique régulière==, à faces planes, quelle que soit sa taille. Ses faces sont lisses et planes, ses arêtes droites, et personne ne les a taillées : elles se forment naturellement, pendant la croissance du cristal.",
       "Par exemple, un grain de sel est un petit cube d'environ 0,4 mm de côté. À l'autre extrême, les cristaux de gypse de la grotte de Naica, au Mexique, atteignent 11 m de long : ils gardent pourtant des faces planes et des arêtes droites.",
-      {table: {legende: "Une même régularité à toutes les tailles", entetes: ["Cristal", "Taille", "Forme"],
-       lignes: [["Grain de sel (chlorure de sodium)", "≈ 0,4 mm", "Cube"], ["Pyrite", "Quelques cm", "Cubes"], ["Gypse de Naica", "Jusqu'à 11 m", "Longues « poutres » à faces planes"]]}},
       {aside: "Attention", texte: "« Souvent » ne veut pas dire « toujours » : un cristal qui s'est formé serré contre d'autres cristaux, dans une roche par exemple, n'a pas toujours de belles faces visibles. C'est son organisation intérieure qui compte."}
      ]},
      {titre: "Un empilement régulier : l'état cristallin", blocs: [
@@ -921,8 +919,6 @@ var NIVEAUX = [
 
    activites: [
     {
-     /* Masquée tant que l'activité n'a pas été faite en classe : enlever  cache: true,  pour l'afficher */
-     cache: true,
      type: "Activité", titre: "Les galets de Nice",
      resume: "La plage de Nice est un cordon de galets de 4,5 km qui protège la ville des vagues de tempête, mais elle perd chaque année des milliers de mètres cubes de galets. À l'aide de quatre documents (origine des galets apportés par le Var et le Paillon, lames minces de trois galets observées au microscope, dureté et usure des minéraux, effets des aménagements humains), on a cherché quel galet, entre granite, calcaire et gypse, est le plus adapté pour recharger la plage.",
      pourquoi: "Utiliser des connaissances sur les minéraux et les roches pour éclairer un vrai choix d'aménagement du littoral. Pour répondre, il fallait regarder à l'intérieur des galets, à l'échelle de leurs cristaux.",
@@ -942,14 +938,11 @@ var NIVEAUX = [
     sections: [
      {titre: "Le minéral : une composition et une organisation", blocs: [
       "Un ==[[minéral]]== est défini par sa ==composition chimique et son organisation cristalline==. Il faut les deux à la fois : sa composition chimique dit de quels atomes ou ions il est formé (sa formule) ; son organisation cristalline dit comment ces atomes ou ions sont empilés dans le cristal.",
-      {table: {legende: "Quelques minéraux et leur composition chimique", entetes: ["Minéral", "Formule chimique", "Dureté (échelle de Mohs)"],
-       lignes: [["Gypse", "CaSO₄, 2 H₂O", "2"], ["Calcite", "CaCO₃", "3"], ["Feldspath", "Silicate (Si, O, Al…)", "6"], ["Quartz", "SiO₂", "7"]]}},
+      "Par exemple, le quartz a pour formule SiO₂, la calcite CaCO₃ et le gypse CaSO₄, 2 H₂O. Chacun possède en plus sa propre organisation cristalline.",
       {aside: "Pour bien comprendre", texte: "Une même formule ne suffit pas à définir un minéral. Le carbonate de calcium (CaCO₃) peut cristalliser de deux façons différentes : la calcite et l'aragonite, celle de la nacre vue en introduction. Même composition, organisation différente : ce sont deux minéraux distincts."}
      ]},
      {titre: "La roche : un assemblage de cristaux", blocs: [
       "Une ==[[roche]]== est formée de cristaux d'un seul ou de plusieurs minéraux. Le calcaire est formé surtout de cristaux de calcite ; une roche de gypse, de cristaux de gypse. Le granite, lui, associe des cristaux de trois minéraux : quartz, feldspath et mica.",
-      {table: {legende: "Une roche, un ou plusieurs minéraux", entetes: ["Roche", "Minéral(aux)", "Nombre de minéraux"],
-       lignes: [["Gypse", "Gypse", "Un seul"], ["Calcaire", "Calcite", "Un seul"], ["Granite", "Quartz, feldspath, mica", "Plusieurs"]]}},
       "On peut ainsi décrire la matière à des échelles emboîtées, de l'atome à la roche :",
       {table: {legende: "De l'atome à la roche", entetes: ["Niveau", "Ordre de grandeur", "Ce que c'est"],
        lignes: [["Atome ou ion", "0,1 nm (10⁻¹⁰ m)", "Particule de base de la matière"], ["Maille", "Moins de 1 nm", "Plus petit motif qui se répète"], ["Cristal", "Du µm au mètre", "Empilement régulier de mailles"], ["Roche", "Du cm au km", "Assemblage de cristaux d'un ou plusieurs minéraux"]]}},
@@ -957,16 +950,26 @@ var NIVEAUX = [
      ]},
      {titre: "Les cristaux déterminent les propriétés de la roche", blocs: [
       "Les cristaux d'une roche déterminent ses propriétés, comme sa ==[[dureté]]==. La dureté d'un minéral est sa résistance à la rayure : un minéral dur raye un minéral plus tendre. On la mesure sur l'[[échelle de Mohs]], de 1 (le plus tendre) à 10 (le diamant).",
-      "Une roche formée de minéraux durs, comme le granite (quartz et feldspath), résiste bien à l'usure. Une roche formée de minéraux tendres, comme le gypse ou le calcaire, s'use beaucoup plus vite. Le gypse, en plus, se dissout lentement dans l'eau.",
+      "Une roche formée de minéraux durs, comme le granite (quartz : 7, feldspath : 6), résiste bien à l'usure. Une roche formée de minéraux tendres, comme le gypse (2) ou le calcaire (calcite : 3), s'use beaucoup plus vite. Le gypse, en plus, se dissout lentement dans l'eau.",
       "Ce que l'on observe à l'échelle de la roche (sa résistance) s'explique donc par ce qui se passe à l'échelle de ses cristaux (la nature des minéraux et leur proportion).",
       {aside: "Pour bien comprendre", texte: "Dans une roche formée de plusieurs minéraux, ce sont surtout les minéraux majoritaires qui fixent ses propriétés. Le granite contient un peu de mica tendre, mais il reste très résistant car il est formé surtout de quartz et de feldspath."},
       {aside: "À retenir en priorité", texte: "Savoir distinguer atome, maille, cristal, minéral et roche, et savoir expliquer une propriété d'une roche à partir des minéraux qui la composent."}
+     ]},
+     {titre: "La taille des cristaux dépend du refroidissement", blocs: [
+      "Les roches magmatiques se forment quand un magma, de la roche fondue, refroidit. Pendant ce refroidissement, les atomes ont plus ou moins de temps pour s'empiler de façon régulière : la ==vitesse de refroidissement du magma== fixe donc la taille des cristaux.",
+      "Si le refroidissement est lent, en profondeur, les cristaux ont le temps de grandir : on obtient de ==gros cristaux==, visibles à l'œil nu, dans des [[roches plutoniques|roche plutonique]] comme le granite. S'il est rapide, en surface, les cristaux restent ==petits== : c'est le cas des [[roches volcaniques|roche volcanique]] comme le basalte.",
+      "Si le refroidissement est très rapide, les atomes n'ont pas le temps de s'organiser : il se forme un ==[[verre|solide amorphe]]==, sans organisation régulière des atomes, comme l'obsidienne. Ce n'est pas un cristal.",
+      {aside: "Pour bien comprendre", texte: "Pense à des élèves qui doivent se ranger en rangs : avec beaucoup de temps, ils forment de longs rangs bien alignés (gros cristaux) ; avec peu de temps, de petits groupes rangés (petits cristaux) ; s'il faut s'arrêter d'un coup, chacun reste où il est, en désordre (verre)."}
      ]}
     ],
     /* « En résumé » = les bilans du cours, mot pour mot */
     recap: [
      {titre: "Bilan 1", texte: "Un minéral est défini par sa composition chimique et son organisation cristalline."},
-     {texte: "Une roche est formée de cristaux d'un seul ou de plusieurs minéraux, et ces cristaux déterminent ses propriétés, comme sa dureté."}
+     {texte: "Une roche est formée de cristaux d'un seul ou de plusieurs minéraux, et ces cristaux déterminent ses propriétés, comme sa dureté."},
+     {titre: "Bilan 2 – La formation des cristaux", texte: "La vitesse de refroidissement du magma :"},
+     {texte: "Lent : gros cristaux → roches plutoniques (granite)."},
+     {texte: "Rapide : petits cristaux → roches volcaniques (basalte)."},
+     {texte: "Très rapide : formation de verre amorphe, sans organisation régulière des atomes (obsidienne)."}
     ]
    },
 
@@ -975,7 +978,10 @@ var NIVEAUX = [
     ["Roche", "Assemblage de cristaux d'un ou de plusieurs minéraux."],
     ["Dureté", "Résistance d'un minéral à la rayure."],
     ["Échelle de Mohs", "Échelle de dureté des minéraux, de 1 (tendre) à 10 (diamant)."],
-    ["Composition chimique", "Nature des atomes ou des ions qui forment un minéral (sa formule)."]
+    ["Composition chimique", "Nature des atomes ou des ions qui forment un minéral (sa formule)."],
+    ["Roche plutonique", "Roche formée par refroidissement lent d'un magma en profondeur : gros cristaux (granite)."],
+    ["Roche volcanique", "Roche formée par refroidissement rapide d'un magma en surface : petits cristaux (basalte)."],
+    ["Solide amorphe", "Solide dont les atomes ne sont pas organisés régulièrement, comme le verre."]
    ],
 
    qcm: [
@@ -992,7 +998,84 @@ var NIVEAUX = [
     {n: 2, q: "Pourquoi le granite résiste-t-il bien à l'usure ?", o: ["Parce qu'il contient beaucoup de mica", "Parce qu'il est surtout formé de quartz et de feldspath, minéraux durs", "Parce qu'il est un seul cristal", "Parce qu'il se dissout dans l'eau"], r: 1, e: "Ses minéraux majoritaires sont durs (6 et 7) et presque insolubles."},
     {n: 3, q: "Le gypse s'use très vite dans l'eau de mer. Deux raisons liées à son minéral :", o: ["il est dur et insoluble", "il est très tendre (dureté 2) et se dissout lentement dans l'eau", "il contient du quartz", "il est formé de plusieurs minéraux"], r: 1, e: "Les propriétés de la roche viennent de celles de son minéral."},
     {n: 3, q: "Le granite contient un peu de mica, minéral tendre. Pourquoi reste-t-il résistant ?", o: ["Parce que le mica est en réalité dur", "Parce que ce sont surtout ses minéraux majoritaires qui fixent ses propriétés", "Parce que le mica disparaît", "Parce que le granite est un minéral"], r: 1, e: "Le quartz et le feldspath forment l'essentiel de la roche."},
-    {n: 3, q: "Quelle phrase répond le mieux à la problématique ?", o: ["Une roche a toujours les mêmes propriétés", "Les propriétés d'une roche, comme sa dureté, dépendent des cristaux des minéraux qui la composent", "Les propriétés d'une roche dépendent de sa couleur", "Une roche n'est pas formée de cristaux"], r: 1, e: "C'est le bilan de la partie 2a)."}
+    {n: 3, q: "Quelle phrase répond le mieux à la problématique ?", o: ["Une roche a toujours les mêmes propriétés", "Les propriétés d'une roche, comme sa dureté, dépendent des cristaux des minéraux qui la composent", "Les propriétés d'une roche dépendent de sa couleur", "Une roche n'est pas formée de cristaux"], r: 1, e: "C'est le bilan de la partie 2a)."},
+    {n: 1, q: "Un magma qui refroidit lentement donne :", o: ["de gros cristaux", "de petits cristaux", "du verre", "aucun solide"], r: 0, e: "Les atomes ont le temps de s'empiler : roche plutonique, comme le granite."},
+    {n: 1, q: "L'obsidienne est :", o: ["un cristal", "un verre volcanique, solide amorphe", "une roche plutonique", "un minéral fibreux"], r: 1, e: "Elle se forme par refroidissement très rapide d'une lave."},
+    {n: 2, q: "Le basalte a de petits cristaux car son magma a refroidi :", o: ["très lentement, en profondeur", "rapidement, en surface", "dans l'eau de mer froide pendant des millions d'années", "il n'a pas refroidi"], r: 1, e: "C'est une roche volcanique."},
+    {n: 3, q: "Pourquoi un refroidissement très rapide donne-t-il un verre et non des cristaux ?", o: ["Parce que les atomes disparaissent", "Parce que les atomes n'ont pas le temps de s'organiser régulièrement", "Parce que le verre est plus dur", "Parce que les cristaux fondent"], r: 1, e: "Un solide amorphe n'a pas d'organisation régulière de ses atomes."}
+   ]
+  },
+  /* ================================================================ 2b */
+  {
+   id: "2b",
+   titre: "L'amiante",
+   problematique: "Pourquoi l'amiante est-il dangereux, et comment l'organisation de ses atomes l'explique-t-elle ?",
+
+   activites: [
+    {
+     type: "Activité · Travail de groupe", titre: "L'amiante, un minéral dangereux pour la santé",
+     resume: "Situation : le gymnase d'une commune, construit en 1975, va être rénové ; les ouvriers vont retirer les faux plafonds et les dalles de sol. Par groupes de quatre, chacun a d'abord étudié seul un document (l'amiante et ses usages, l'organisation du chrysotile, le trajet des fibres dans les poumons, les maladies et la prévention), puis le groupe a rédigé une réponse commune d'environ 15 lignes pour expliquer aux usagers et aux ouvriers pourquoi ces travaux présentent un risque et quelles précautions prendre.",
+     pourquoi: "Utiliser ce que l'on sait des minéraux pour comprendre un vrai problème de santé publique, encore d'actualité. L'activité demandait de relier l'organisation des atomes d'un minéral, à l'échelle microscopique, à ses effets sur le corps humain.",
+     apport: "Elle a montré que la forme en fibres de l'amiante vient de l'organisation de ses atomes, et que ce sont ces fibres très fines, inhalées, qui provoquent des maladies des dizaines d'années plus tard. Elle a aussi montré à quoi sert la connaissance des minéraux : comprendre leurs propriétés pour les utiliser, mais aussi anticiper les risques. C'est ce que résume le bilan 2b).",
+     correction: [
+      ["Doc. 1 · Qu'est-ce que l'amiante ?", "L'amiante est un minéral naturel fibreux (chrysotile), extrait de serpentinites. Résistant à la chaleur, isolant et bon marché, il a été massivement utilisé jusqu'en 1997 (jusqu'à environ 150 000 t par an vers 1975), surtout dans le bâtiment : amiante-ciment, dalles de sol, faux plafonds, colles."],
+      ["Doc. 2 · Du feuillet à la fibre", "Les atomes du chrysotile forment des feuillets réguliers à deux couches de tailles différentes : le feuillet s'enroule en fibrilles (≈ 25 nm), qui se regroupent en fibres (0,1 à 1 µm) se divisant dans la longueur. L'organisation microscopique explique la forme macroscopique en fibres ; l'antigorite, aux feuillets ondulés, n'est pas fibreuse."],
+      ["Doc. 3 · Des fibres qui restent dans les poumons", "Les fibres sont très fines (0,1 à 1 µm, environ 100 fois plus fines qu'un cheveu) : elles sont inhalées jusqu'aux alvéoles. Les fibres longues ne sont pas éliminées : elles persistent plus de 30 ans et entretiennent une inflammation (corps asbestosiques)."],
+      ["Doc. 4 · Des maladies des dizaines d'années plus tard", "Les maladies (asbestose, cancer du poumon, mésothéliome) apparaissent 30 à 40 ans après l'exposition : la consommation a culminé vers 1975, les cas de mésothéliome augmentent encore après 2000 (≈ 800 puis ≈ 1 110 par an). De plus, l'amiante reste dans les bâtiments anciens : les travaux exposent encore les ouvriers du bâtiment."],
+      ["Groupe · Exemple de réponse", "Le gymnase a été construit en 1975, à l'époque où l'amiante était très utilisé dans le bâtiment, notamment dans les faux plafonds et les dalles de sol : il peut donc en contenir. L'amiante est un minéral dont les atomes forment des feuillets qui s'enroulent en fibrilles, regroupées en fibres très fines. En retirant ces matériaux, on libère des fibres dans l'air. Inhalées, elles descendent jusqu'aux alvéoles pulmonaires, où elles restent des dizaines d'années et entretiennent une inflammation. Elles peuvent provoquer, 30 à 40 ans plus tard, une asbestose, un cancer du poumon ou un mésothéliome, un cancer souvent mortel.<br><br>Avant les travaux, un repérage de l'amiante est obligatoire. Si de l'amiante est trouvé, son retrait doit être confié à une entreprise certifiée : zone de travail confinée, combinaisons et masques pour les ouvriers, gymnase fermé au public, puis mesure des fibres dans l'air avant sa réouverture."]
+     ],
+     conclusionTitre: "Critères de réussite",
+     conclusion: "J'explique pourquoi ce gymnase peut contenir de l'amiante ; j'explique comment l'organisation des atomes de l'amiante donne des fibres ; j'explique comment ces fibres atteignent les poumons et pourquoi elles y restent ; je présente les maladies et le délai avant leur apparition ; je propose des précautions justifiées par les documents."
+    }
+   ],
+
+   essentiel: {
+    sections: [
+     {titre: "L'organisation des atomes fixe les propriétés d'un minéral", blocs: [
+      "Les ==propriétés d'un minéral dépendent de l'organisation de ses atomes==. L'[[amiante]] en est un exemple frappant : dans le [[chrysotile]], la principale variété d'amiante, les atomes sont empilés de façon régulière en feuillets. Chaque feuillet est formé de deux couches qui n'ont pas tout à fait la même taille : il se courbe et s'enroule sur lui-même, comme une feuille de papier que l'on roule.",
+      "Ces minuscules tubes se regroupent en [[fibres|fibre]] qui se séparent facilement dans le sens de la longueur. C'est donc l'organisation microscopique des atomes qui donne à l'amiante sa ==forme fibreuse==, visible à l'œil nu, et sa grande résistance à la chaleur.",
+      {aside: "Pour bien comprendre", texte: "L'antigorite a une composition très proche de celle du chrysotile, mais ses feuillets sont ondulés et ne s'enroulent pas : elle forme une roche compacte, sans fibres. Même composition ou presque, organisation différente, propriétés différentes : c'est exactement ce qui définit un minéral (partie 2a)."}
+     ]},
+     {titre: "Des fibres très fines qui provoquent des maladies", blocs: [
+      "Ces fibres sont ==très fines==, environ 100 fois plus fines qu'un cheveu et invisibles à l'œil nu. ==Inhalées==, elles descendent jusqu'aux [[alvéoles pulmonaires|alvéole pulmonaire]], où se font les échanges de gaz avec le sang.",
+      "Les cellules de défense du poumon n'arrivent pas à éliminer les fibres longues : elles y restent des dizaines d'années et entretiennent une inflammation. Elles ==provoquent des maladies== graves : l'asbestose (le poumon devient rigide), le cancer du poumon et le [[mésothéliome]], un cancer de l'enveloppe des poumons.",
+      {aside: "Attention", texte: "Ces maladies apparaissent 30 à 40 ans après l'exposition. C'est pourquoi on compte encore de nombreux malades aujourd'hui, alors que l'amiante est interdit en France depuis 1997 : il reste présent dans beaucoup de bâtiments construits avant cette date."}
+     ]},
+     {titre: "Connaître la structure des minéraux : utiliser et prévenir", blocs: [
+      "==Étudier la structure des minéraux== permet de comprendre leurs propriétés et d'en tirer profit : matériaux de construction, isolants, verres, composants électroniques… L'amiante a été choisi pour sa résistance à la chaleur et son faible coût, justement grâce à sa structure.",
+      "Mais cette connaissance permet aussi d'==anticiper les risques== pour la santé et l'environnement. Pour l'amiante, cela se traduit par des règles précises : repérage obligatoire avant des travaux dans un bâtiment ancien, retrait confié à des entreprises spécialisées, zone de travail fermée, protections et contrôle de l'air.",
+      {aside: "À retenir en priorité", texte: "Savoir expliquer la chaîne complète : organisation des atomes → forme en fibres → fibres inhalées qui restent dans les poumons → maladies des dizaines d'années plus tard. Les chiffres précis des documents n'ont pas à être appris."}
+     ]}
+    ],
+    /* « En résumé » = les bilans du cours, mot pour mot */
+    recap: [
+     {titre: "Bilan 2b)", texte: "Les propriétés d'un minéral dépendent de l'organisation de ses atomes : celle de l'amiante lui donne une forme fibreuse et une grande résistance. Ces fibres très fines, inhalées, provoquent des maladies."},
+     {texte: "Étudier la structure des minéraux permet de comprendre leurs propriétés, d'en tirer profit (matériaux, technologies) et d'anticiper les risques pour la santé et l'environnement."}
+    ]
+   },
+
+   flashcards: [
+    ["Amiante", "Minéral naturel en forme de fibres, interdit en France depuis 1997."],
+    ["Chrysotile", "Principale variété d'amiante : ses feuillets d'atomes s'enroulent en fibres."],
+    ["Fibre", "Élément très long et très fin."],
+    ["Alvéole pulmonaire", "Petit sac au fond des poumons, où se font les échanges de gaz avec le sang."],
+    ["Mésothéliome", "Cancer de l'enveloppe des poumons, causé par l'amiante."]
+   ],
+
+   qcm: [
+    {n: 1, q: "L'amiante est :", o: ["une roche volcanique", "un minéral naturel en forme de fibres", "un matériau synthétique", "un verre"], r: 1, e: "Sa variété la plus utilisée est le chrysotile."},
+    {n: 1, q: "En France, l'amiante est interdit depuis :", o: ["1949", "1975", "1997", "2016"], r: 2, e: "Depuis le 1er janvier 1997."},
+    {n: 1, q: "Pourquoi l'amiante a-t-il été très utilisé dans le bâtiment ?", o: ["Il est coloré", "Il résiste à la chaleur, il isole et il est bon marché", "Il est soluble dans l'eau", "Il est transparent"], r: 1, e: "Ces propriétés viennent de sa structure."},
+    {n: 1, q: "Les fibres d'amiante inhalées descendent jusqu'aux :", o: ["alvéoles pulmonaires", "reins", "muscles", "os"], r: 0, e: "C'est là que se font les échanges de gaz avec le sang."},
+    {n: 1, q: "Quelle maladie est un cancer causé par l'amiante ?", o: ["La grippe", "Le mésothéliome", "Le diabète", "L'asthme"], r: 1, e: "C'est un cancer de l'enveloppe des poumons."},
+    {n: 2, q: "Dans le chrysotile, les feuillets d'atomes :", o: ["restent plats", "s'enroulent sur eux-mêmes", "forment des cubes", "se dissolvent"], r: 1, e: "Les tubes ainsi formés se regroupent en fibres."},
+    {n: 2, q: "La forme en fibres de l'amiante s'explique par :", o: ["sa couleur", "l'organisation de ses atomes", "son lieu d'extraction", "son prix"], r: 1, e: "L'organisation microscopique explique la forme macroscopique."},
+    {n: 2, q: "Pourquoi les fibres d'amiante restent-elles des dizaines d'années dans les poumons ?", o: ["Elles se dissolvent lentement", "Les cellules de défense n'arrivent pas à éliminer les fibres longues", "Elles sont trop grosses pour bouger", "Elles se transforment en cristaux de sel"], r: 1, e: "Elles entretiennent une inflammation."},
+    {n: 2, q: "Les maladies de l'amiante apparaissent en moyenne :", o: ["quelques jours après l'exposition", "1 à 2 ans après", "30 à 40 ans après", "jamais chez l'adulte"], r: 2, e: "C'est pourquoi on compte encore des malades aujourd'hui."},
+    {n: 2, q: "Avant des travaux dans un bâtiment construit avant 1997, il faut :", o: ["rien de particulier", "faire un repérage de l'amiante par un spécialiste", "peindre les murs", "ouvrir les fenêtres"], r: 1, e: "S'il y a de l'amiante, le retrait est confié à une entreprise certifiée."},
+    {n: 3, q: "L'antigorite a une composition proche du chrysotile mais ne forme pas de fibres. Pourquoi ?", o: ["Elle ne contient pas d'atomes", "Ses feuillets sont ondulés et ne s'enroulent pas", "Elle est amorphe", "Elle est plus récente"], r: 1, e: "Organisation différente, propriétés différentes."},
+    {n: 3, q: "Pourquoi compte-t-on encore des malades de l'amiante, alors qu'il est interdit depuis 1997 ?", o: ["Parce que l'interdiction n'est pas respectée", "Parce que les maladies apparaissent 30 à 40 ans après l'exposition et que l'amiante reste dans d'anciens bâtiments", "Parce que l'amiante est contagieux", "Parce que les fibres se reforment"], r: 1, e: "Le délai explique les malades actuels ; les bâtiments anciens expliquent les expositions actuelles."},
+    {n: 3, q: "Quelle phrase résume le mieux l'intérêt d'étudier la structure des minéraux ?", o: ["Elle ne sert qu'à les classer", "Elle permet de comprendre leurs propriétés, de les utiliser et d'anticiper les risques", "Elle permet seulement de les rendre plus beaux", "Elle n'a aucun lien avec la santé"], r: 1, e: "C'est le bilan de la partie 2b)."}
    ]
   }
   ]
@@ -1319,7 +1402,8 @@ function renderEssentiel(tab, p){
     s.blocs.forEach(function(b){
       if (typeof b === 'string') h += '<p>' + rich(b) + '</p>';
       else if (b.table) h += tableHtml(b.table);
-      else if (b.html) h += b.html; '<div class="aside"><span class="lab">' + esc(b.aside) + '</span><p>' + rich(b.texte) + '</p></div>';
+      else if (b.html) h += b.html;
+      else if (b.aside) h += '<div class="aside"><span class="lab">' + esc(b.aside) + '</span><p>' + rich(b.texte) + '</p></div>';
     });
     h += '</section>';
   });
